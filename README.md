@@ -3,25 +3,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=160&section=header&text=Summaira%20Muzaffar&fontSize=36&fontColor=ffffff" alt="Summaira Muzaffar" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C5364&center=true&vCenter=true&width=800&lines=I+build+AI+that+actually+runs.;LLM+tools,+RAG+apps,+vision+models." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C5364&center=true&vCenter=true&width=800&lines=LLM+tools,+RAG+apps,+vision+models." alt="Typing animation" />
 </p>
 
 I am Summaira, an AI developer and researcher from Wah, Pakistan.
 
-I spend most of my time in the terminal, in GitHub, and inside models that I can test with real numbers. If it is not live, it is not done.
-
-## My git log
-
-```
-2026  Research Assistant, CARE dotAI, built AI apps, tested them, fixed bugs
-2026  ChartQA, a chart question answering dataset and a fine tuned vision model
-2026  Stockwise, stock forecasting with PatchTST-GAN
-2026  Teaching an AI to Smell, an MPNN that predicts 138 odor descriptors
-2026  DocSage, ask your own documents anything, with citations
-2026  Paper Review Assistant, reviews research papers paragraph by paragraph
-2026  Image Quality Enhancer, Real-ESRGAN upscaling that actually runs
-2026  BS Computer Science, Sir Syed CASE Institute of Technology
-```
+I spend most of my time here, in the terminal and in GitHub.
 
 ## Right now
 
