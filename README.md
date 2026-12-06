@@ -10,6 +10,19 @@ I am Summaira, an AI developer and researcher from Wah, Pakistan.
 
 I spend most of my time here, in the terminal and in GitHub.
 
+## My git log
+
+```
+2026  Research Assistant, CARE dotAI, built AI apps, tested them, fixed bugs
+2026  ChartQA, a chart question answering dataset and a fine tuned vision model
+2026  Stockwise, stock forecasting with PatchTST-GAN
+2026  Teaching an AI to Smell, an MPNN that predicts 138 odor descriptors
+2026  DocSage, ask your own documents anything, with citations
+2026  Paper Review Assistant, reviews research papers paragraph by paragraph
+2026  Image Quality Enhancer, Real-ESRGAN upscaling
+2026  BS Computer Science, Sir Syed CASE Institute of Technology
+```
+
 ## Right now
 
 - ChartQA, finishing the full evaluation of the v2 fine tuned model
