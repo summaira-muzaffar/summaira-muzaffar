@@ -50,7 +50,24 @@ I spend most of my time in the terminal, in GitHub, and inside models that I can
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21F?style=flat-square&logo=huggingface&logoColor=black)
 
-Python, PyTorch, FastAPI, Streamlit, ChromaDB, PostgreSQL, React, Docker, n8n, WhisperX, FFmpeg, MCP
+- Languages: Python, SQL, JavaScript
+- AI and ML: PyTorch, machine learning, computer vision, NLP, LLM tools, RAG, ChromaDB and vector databases, sentence-transformers, Gemini, WhisperX
+- Backend and APIs: FastAPI, MCP, n8n, Alembic, Prisma
+- Data: PostgreSQL, MySQL, SQL Server, Elasticsearch
+- Frontend and tools: React, Streamlit, Docker, Git, FFmpeg
+
+## What I have worked on
+
+- Research Assistant, CARE dotAI, September to November 2026. I built AI applications, tested them, and fixed bugs. I worked on Newsdesk, a news monitoring app, and OBE Ledger, an outcome-based education system.
+- ChartQA, a chart question answering dataset and a fine tuned vision model
+- Stockwise, stock forecasting with PatchTST-GAN
+- Teaching an AI to Smell, a PyTorch MPNN that predicts 138 odor descriptors from molecular structure
+- DocSage, ask questions about your own documents, with citations
+- Paper Review Assistant, reviews research papers paragraph by paragraph
+- Image Quality Enhancer, Real-ESRGAN image upscaling
+- LATEXIFY, my final year project, research paper formatting with AI
+- AirFrame Studio and Air Pen Plus, gesture controlled drawing with OpenCV and MediaPipe
+- Employee Management System, full stack PERN app
 
 ## How much I am on here
 
