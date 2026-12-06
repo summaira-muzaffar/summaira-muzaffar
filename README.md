@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=160&section=header&text=Summaira%20Muzaffar&fontSize=36&fontColor=ffffff" alt="Summaira Muzaffar" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C5364&center=true&vCenter=true&width=800&lines=I+live+in+git.;I+build+AI+that+actually+runs.;LLM+tools,+RAG+apps,+vision+models." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C5364&center=true&vCenter=true&width=800&lines=I+build+AI+that+actually+runs.;LLM+tools,+RAG+apps,+vision+models." alt="Typing animation" />
 </p>
 
 I am Summaira, an AI developer and researcher from Wah, Pakistan.
@@ -53,8 +53,6 @@ I spend most of my time in the terminal, in GitHub, and inside models that I can
 Python, PyTorch, FastAPI, Streamlit, ChromaDB, PostgreSQL, React, Docker, n8n, WhisperX, FFmpeg, MCP
 
 ## How much I am on here
-
-### My koi
 
 <p align="center">
   <img src="koi/koi.gif" width="420" alt="Pixel art koi drawn from my GitHub activity" />
