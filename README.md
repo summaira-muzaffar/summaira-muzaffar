@@ -47,6 +47,7 @@ I spend most of my time here, in the terminal and in GitHub.
 
 - Research Assistant, CARE dotAI, September to November 2026. I built AI applications, tested them, and fixed bugs. I worked on Newsdesk, a news monitoring app, and OBE Ledger, an outcome-based education system.
 - ChartQA, a chart question answering dataset and a fine tuned vision model
+- [YOLO vs RT-DETR](https://github.com/summaira-muzaffar/yolo-vs-rtdetr), YOLO11n vs RT-DETR-L on the same three videos, frame by frame, on CPU and a T4 GPU: YOLO 64-80 FPS against RT-DETR 23-26 FPS on GPU; RT-DETR found more per frame, 44.7 vs 17.8 on the traffic light video, but noisier
 - Stockwise, stock forecasting with PatchTST-GAN
 - Teaching an AI to Smell, a PyTorch MPNN that predicts 138 odor descriptors from molecular structure
 - DocSage, ask questions about your own documents, with citations
