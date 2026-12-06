@@ -59,16 +59,16 @@ I spend most of my time here, in the terminal and in GitHub.
 ## What I have worked on
 
 - Research Assistant, CARE Dot AI department, September to November 2026. I built AI applications, tested them, and fixed bugs. I worked on Newsdesk, a news monitoring app, and OBE Ledger, an outcome-based education system.
-- ChartQA, a chart question answering dataset and a fine tuned vision model
+- [ChartQA](https://github.com/summaira-muzaffar/chartqa), a chart question answering dataset and a fine tuned vision model, [dataset on Hugging Face](https://huggingface.co/datasets/summaira-muzaffar/chartqa-benchmark)
 - [YOLO vs RT-DETR](https://github.com/summaira-muzaffar/yolo-vs-rtdetr), YOLO11n vs RT-DETR-L on the same three videos, frame by frame, on CPU and a T4 GPU: YOLO 64-80 FPS against RT-DETR 23-26 FPS on GPU; RT-DETR found more per frame, 44.7 vs 17.8 on the traffic light video, but noisier
-- Stockwise, stock forecasting with PatchTST-GAN
-- Teaching an AI to Smell, a PyTorch MPNN that predicts 138 odor descriptors from molecular structure
-- DocSage, ask questions about your own documents, with citations
-- Paper Review Assistant, reviews research papers paragraph by paragraph
-- Image Quality Enhancer, Real-ESRGAN image upscaling
+- [Stockwise](https://github.com/summaira-muzaffar/stockwise), stock forecasting with PatchTST-GAN, [live showcase](https://stockwise-showcase.streamlit.app/)
+- [Teaching an AI to Smell](https://github.com/summaira-muzaffar/teaching-an-ai-to-smell), a PyTorch MPNN that predicts 138 odor descriptors from molecular structure, [live demo](https://huggingface.co/spaces/summaira-muzaffar/openpom-odor-predictor)
+- [DocSage](https://github.com/summaira-muzaffar/docsage), ask questions about your own documents, with citations
+- [Paper Review Assistant](https://github.com/summaira-muzaffar/paper-review-assistant), reviews research papers paragraph by paragraph
+- [Image Quality Enhancer](https://github.com/summaira-muzaffar/image-quality-enhancer), Real-ESRGAN image upscaling
 - LATEXIFY, my final year project, research paper formatting with AI
-- AirFrame Studio and Air Pen Plus, gesture controlled drawing with OpenCV and MediaPipe
-- Employee Management System, full stack PERN app
+- [AirFrame Studio](https://github.com/summaira-muzaffar/AirFrame-Studio) and [Air Pen Plus](https://github.com/summaira-muzaffar/air-pen-plus), gesture controlled drawing with OpenCV and MediaPipe
+- [Employee Management System](https://github.com/summaira-muzaffar/Employee_PERN_stack), full stack PERN app, [live app](https://employeepernstack.vercel.app/)
 
 ## How much I am on here
 
