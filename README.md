@@ -10,7 +10,7 @@ I am Summaira, an AI developer and researcher from Wah, Pakistan.
 
 I spend most of my time here, in the terminal and in GitHub.
 
-Preprint: Enhancing Stock Price Prediction Using a Transformer-Based Generative Adversarial Network (PatchTST-GAN), [Zenodo, 2026](https://doi.org/10.5281/zenodo.24922234).
+Preprint: Enhancing Stock Price Prediction Using a Transformer-Based Generative Adversarial Network (PatchTST-GAN), [Zenodo, 2026](https://doi.org/10.5281/zenodo.24922234) (also on [SSRN](https://ssrn.com/abstract=7779758)).
 
 ## My git log
 
